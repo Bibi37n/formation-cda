@@ -1,0 +1,10 @@
+body {
+    background-color: white;
+    color: black;
+    transition: background-color 2s ease, color 2s ease;
+}
+
+body.dark {
+    background-color: #0f172a;
+    color: white;
+}
